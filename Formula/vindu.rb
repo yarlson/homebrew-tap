@@ -3,9 +3,9 @@
 class Vindu < Formula
   desc "Dynamic tiling window manager for macOS"
   homepage "https://github.com/yarlson/vindu"
-  url "https://github.com/yarlson/vindu/releases/download/v0.7.0/vindu-v0.7.0-macos-universal.zip"
-  version "0.7.0"
-  sha256 "35476d6b9d96e6ccfb589f6616dc62794b52a6c1342c640fa43afa2fc2c75dc8"
+  url "https://github.com/yarlson/vindu/releases/download/v0.8.1/vindu-v0.8.1-macos-universal.zip"
+  version "0.8.1"
+  sha256 "c73612043f8575ef9f13e5001bd2e8a47ce50cf912ac6ba3c91a2e56421fcdb6"
 
   depends_on :macos
 
@@ -15,10 +15,9 @@ class Vindu < Formula
     doc.install "README.md"
   end
 
-  def post_install
-    log_dir = Pathname.new("~/Library/Logs/vindu").expand_path
-    log_dir.mkpath
-    chmod 0700, log_dir
+  post_install_steps do
+    mkdir_p "Library/Logs/vindu", base: :home
+    set_permissions "Library/Logs/vindu", "0700", base: :home, recursive: false
   end
 
   service do
