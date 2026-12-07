@@ -1,10 +1,10 @@
 # Rendered by .github/workflows/release.yml on each tag and pushed to
 # yarlson/homebrew-tap. Edit this template, not the tap copy.
 cask "vindu" do
-  version "0.9.0"
-  sha256 "f1deb3c664227615486f471e706526ed18e46e89e23984c1b7aadb447dff9d00"
+  version "0.9.1"
+  sha256 "047bb9b92df3b484ae940a8ca7f06f03445ceca0aedb8d07e370c500047653f2"
 
-  url "https://github.com/yarlson/vindu/releases/download/v0.9.0/Vindu-v0.9.0-macos-universal.dmg"
+  url "https://github.com/yarlson/vindu/releases/download/v0.9.1/Vindu-v0.9.1-macos-universal.dmg"
   name "Vindu"
   desc "Dynamic tiling window manager"
   homepage "https://github.com/yarlson/vindu"
